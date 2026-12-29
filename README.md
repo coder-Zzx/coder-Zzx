@@ -1,8 +1,8 @@
 ### Hi there 👋
 ### I'm a student major in IoT at XJTU   
 ### here's my [blog](https://xiaozhatecpp.fun/)   
-⏳ Year progress { █████████████████████████████▁ } 98.97 %
+⏳ Year progress { █████████████████████████████▁ } 99.26 %
 ---
-⏰ Updated on Mon, 28 Dec 2026 05:55:08 GMT
+⏰ Updated on Tue, 29 Dec 2026 06:53:44 GMT
 ![Progress Bar CI](https://github.com/liununu/liununu/workflows/Progress%20Bar%20CI/badge.svg)
 ![](https://raw.githubusercontent.com/coder-Zzx/coder-Zzx/main/assets/github-contribution-grid-snake.svg)
